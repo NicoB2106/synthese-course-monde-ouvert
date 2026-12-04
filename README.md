@@ -1,15 +1,15 @@
-# Titre du jeu
+    # Unbound Racing
 
 Phrase choc : ...
 
 - Type de projet : jeu vidéo
-- Auteur : ...
+- Auteur : Nicholas Baena Amaya
 
 ## 1. L'analyse des besoins
 
 ### Le public cible
 
-Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : ...
+Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : Pour les joueurs adolescents, adultes qui aiment la course en monde libre, course poursuite, 
 
 Ce qui est important pour ce public : ...
 
@@ -22,10 +22,10 @@ Ce qui est important pour ce public : ...
 
 ## 2. Le concept
 
-- Catégorie et genre : ...
-- Plateforme(s) : ...
-- Le concept en une phrase (un personnage, un objectif, un obstacle) : ...
-- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : ...
+- Catégorie et genre : Simulation, Course, Action                
+- Plateforme(s) : PC, PlayStation, Xbox
+- Le concept en une phrase (un personnage, un objectif, un obstacle) : Jeu de course de voiture en monde ouvert ou il faut aller à des endroits spécifique pour débloquer des courses/niveaux, des récompenses, des équipes, des types de voitures, des sections de la maps et etc.
+- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Prendre des jours pour tout compléter, recommencer pour essayer de progresser différemment avec d'autres niveaux, d'autres voitures et etc.
 
 ### Les éléments importants appliqués au projet
 
