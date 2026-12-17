@@ -169,4 +169,4 @@ Moteur de la Yaris qui évolue selon les pièces, outils de garage et sirènes d
 - « Toyota GR Yaris Neon Nighttime », par Easy-Peasy.AI, [Easy-Peasy.AI](https://easy-peasy.ai/ai-image-generator/images/a-factory-spec-toyota-8ce8d91c-701a-480c-82d3-ad0576c5290f), Source web (à compléter avec la licence).
 - « Police Car With Lights On at Night in City », par iStockphoto, [iStock](https://www.istockphoto.com/photos/police-chase-night), Source web (à compléter avec la licence).
 - La correction des fautes d'orthographes, la reformulation des phrases et des générations d'images sont assistées par **l'IA (Gemini)**
-- **GitHub Pages :** *À insérer une fois publié (ex. : `https://ton-utilisateur.github.io/unbound-racing/`).*
+- **GitHub Pages :** *À insérer une fois publié (ex. : https://nicob2106.github.io/synthese-course-monde-ouvert/).*
